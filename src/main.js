@@ -13,8 +13,8 @@ import { crearMusica } from './musica.js';
 const $ = (s) => document.querySelector(s), V = (x, y, z) => new THREE.Vector3(x, y, z);
 const { smoothstep, lerp, clamp } = THREE.MathUtils;
 
-// ── Dedicatoria: ?para=Tía Rosa&de=Los Pérez ─────────────────
-const q = new URLSearchParams(location.search), limpio = (n) => (q.get(n) ?? '').replace(/%(20)?/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 40);
+// ── Dedicatoria: ?para=Tía-Rosa&de=Los-Pérez (los guiones se muestran como espacios) ─────────────────
+const q = new URLSearchParams(location.search), limpio = (n) => (q.get(n) ?? '').replace(/%(20)?|-/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 40);
 const para = limpio('para'), de = limpio('de') || FIRMA;
 if (para) { $('#para').textContent = `Para ${para}`; $('#nombre').textContent = `Para: ${para}`; }
 if (de) $('#firma').textContent = `De: ${de}`;
