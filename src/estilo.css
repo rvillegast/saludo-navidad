@@ -30,8 +30,7 @@ button:focus-visible { outline: 3px solid #ffd166; outline-offset: 3px; }
 
 #final { padding-top: calc(env(safe-area-inset-top) + 54px); padding-bottom: calc(env(safe-area-inset-bottom) + 18px); }
 #final h1 { font-size: clamp(42px, 13.8vw, 96px); text-shadow: 0 2px 22px #1a1d5c99; }
-#nombre { font: 400 clamp(26px, 7vw, 40px) 'Berkshire Swash', Georgia, serif; color: #ffdf9a; }
-#firma { font-weight: 700; margin-top: 6px; color: #ffdf9a; text-shadow: 0 1px 10px #1a1d5c; }
+#nombre, #firma { font: 400 clamp(23px, 6.4vw, 38px)/1.2 'Berkshire Swash', Georgia, serif; color: #fff0c4; text-shadow: 0 1px 3px #1a1d5ccc, 0 2px 14px #1a1d5c; }
 #final .abajo { display: flex; gap: 10px; }
 #repetir { background: var(--crema); color: var(--rojo); }
 .leyendo #final > * { visibility: hidden; }

@@ -1,5 +1,5 @@
 // Todo lo que se lee en la tarjeta. Cambia aquí los textos y vuelve a correr `npm run build`.
-export const FIRMA = ''; // por ejemplo 'Con cariño, la familia Pérez'. También se puede poner en el enlace con ?de=
+export const FIRMA = ''; // por ejemplo 'Los Pérez' (se verá como "De: Los Pérez"). También se puede poner en el enlace con ?de=
 
 export const DESEOS = [
   { palabra: 'Amor', frase: 'Que nunca te falte un abrazo a tiempo ni alguien con quien compartir la mesa.', caja: '#d92b3f', cinta: '#ffe3b0' },

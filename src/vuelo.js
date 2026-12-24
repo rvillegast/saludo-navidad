@@ -5,7 +5,7 @@ const { smoothstep, lerp } = THREE.MathUtils;
 export const T = { acercar: 7.5, primero: 13, cada: 2.5, caida: 1.7, final: 30.5, fin: 34.5 };
 const DT = 0.02, FIN = 40, RF = 6.6, VF = 3.4;
 const radio = (t) => lerp(lerp(26, 4.3, smoothstep(t, 6, 12.5)), RF, smoothstep(t, 29.5, 36));
-const altura = (t) => lerp(lerp(lerp(13, 4.2, smoothstep(t, 6, 12.5)), 5.4, smoothstep(t, 16, 28)), 7.9, smoothstep(t, 29, 34));
+const altura = (t) => lerp(lerp(lerp(13, 4.2, smoothstep(t, 6, 12.5)), 5.4, smoothstep(t, 16, 28)), 6.9, smoothstep(t, 29, 34));
 const centro = (t) => lerp(0, -12.5, smoothstep(t, 29.5, 36));
 const rapidez = (t) => lerp(lerp(5, 4.6, smoothstep(t, 8, 13)), VF, smoothstep(t, 30, 36));
 

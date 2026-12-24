@@ -17,7 +17,7 @@ const js = async (e) => { const r = await cdp('Runtime.evaluate', { expression: 
 const espera = (ms) => new Promise((r) => setTimeout(r, ms));
 await cdp('Runtime.enable'); await cdp('Page.enable');
 await cdp('Emulation.setDeviceMetricsOverride', { width: +ancho, height: +alto, deviceScaleFactor: previa ? 1 : 2, mobile: +ancho < 700 });
-await cdp('Page.navigate', { url: pathToFileURL(resolve('docs/index.html')) + (previa ? '' : '?para=' + encodeURIComponent('tía Rosa')) });
+await cdp('Page.navigate', { url: pathToFileURL(resolve('docs/index.html')) + (previa ? '' : '?para=' + encodeURIComponent('Tía Rosa') + '&de=' + encodeURIComponent('Raúl')) });
 for (let i = 0; i < 60 && !(await js('!!window.tarjeta')); i++) await espera(250);
 await espera(1200);
 const foto = async (archivo, op = { format: 'png' }) => writeFileSync(archivo, Buffer.from((await cdp('Page.captureScreenshot', op)).data, 'base64'));

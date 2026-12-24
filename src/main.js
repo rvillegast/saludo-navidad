@@ -16,8 +16,8 @@ const { smoothstep, lerp, clamp } = THREE.MathUtils;
 // ── Dedicatoria: ?para=Tía Rosa&de=Los Pérez ─────────────────
 const q = new URLSearchParams(location.search), limpio = (n) => (q.get(n) ?? '').trim().slice(0, 40);
 const para = limpio('para'), de = limpio('de') || FIRMA;
-if (para) { $('#para').textContent = `Para ${para}`; $('#nombre').textContent = para; }
-$('#firma').textContent = de;
+if (para) { $('#para').textContent = `Para ${para}`; $('#nombre').textContent = `Para: ${para}`; }
+if (de) $('#firma').textContent = `De: ${de}`;
 
 const musica = crearMusica();
 $('#sonido').onclick = () => { musica.iniciar(); const s = musica.alternar(); $('#sonido').setAttribute('aria-pressed', String(s)); $('#sonido').setAttribute('aria-label', s ? 'Silenciar música' : 'Activar música'); };
