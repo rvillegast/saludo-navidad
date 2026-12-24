@@ -14,7 +14,7 @@ const $ = (s) => document.querySelector(s), V = (x, y, z) => new THREE.Vector3(x
 const { smoothstep, lerp, clamp } = THREE.MathUtils;
 
 // ── Dedicatoria: ?para=Tía Rosa&de=Los Pérez ─────────────────
-const q = new URLSearchParams(location.search), limpio = (n) => (q.get(n) ?? '').trim().slice(0, 40);
+const q = new URLSearchParams(location.search), limpio = (n) => (q.get(n) ?? '').replace(/%(20)?/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 40);
 const para = limpio('para'), de = limpio('de') || FIRMA;
 if (para) { $('#para').textContent = `Para ${para}`; $('#nombre').textContent = `Para: ${para}`; }
 if (de) $('#firma').textContent = `De: ${de}`;
