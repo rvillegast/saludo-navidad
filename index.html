@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Un saludo de Navidad para ti</title>
+    <meta name="description" content="El Viejito Pascuero viene en camino con regalos muy especiales. Toca para abrir." />
+    <meta name="theme-color" content="#1b2160" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Un saludo de Navidad para ti" />
+    <meta property="og:description" content="El Viejito Pascuero viene en camino con regalos muy especiales. Toca para abrir." />
+    <meta property="og:url" content="%SITIO%" />
+    <meta property="og:image" content="%SITIO%saludo.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2 27 26H5z' fill='%231f7a4d'/%3E%3Cpath d='M14 26h4v5h-4z' fill='%236b4128'/%3E%3Ccircle cx='16' cy='4' r='3' fill='%23ffd166'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <canvas id="lienzo" role="img" aria-label="El Viejito Pascuero vuela en su trineo con renos y deja regalos junto a un árbol de Navidad"></canvas>
+
+    <main class="capa" id="portada">
+      <p id="para"></p>
+      <h1>Tienes un saludo de Navidad</h1>
+      <div class="abajo"><button id="abrir">Abrir mi saludo</button><p>Mejor con sonido</p></div>
+    </main>
+    <section class="capa" id="historia"><div id="texto" aria-live="polite"></div><button class="abajo" id="saltar">Saltar</button></section>
+    <section class="capa" id="final">
+      <h1>Feliz Navidad</h1>
+      <p id="nombre"></p>
+      <p id="firma"></p>
+      <div class="abajo"><button id="pista">Abrir regalos</button><button id="repetir">Ver de nuevo</button></div>
+    </section>
+
+    <aside id="deseo" role="status" hidden><h2></h2><p></p><div><button id="cerrar">Cerrar</button><button id="otro">Abrir otro</button></div></aside>
+    <button id="sonido" aria-pressed="true" aria-label="Silenciar música">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18.5v-13L7.500 9.500z" /><path class="si" d="M15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a7.800 7.800 0 0 1 0 11" /><path class="no" d="m16 9.500 5 5m0-5-5 5" /></svg>
+    </button>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

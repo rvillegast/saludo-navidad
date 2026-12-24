@@ -1,0 +1,20 @@
+{
+  "name": "saludo-navidad",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "captura": "node scripts/captura.mjs"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@fontsource/berkshire-swash": "^5.3.1",
+    "@fontsource/figtree": "^5.3.1",
+    "vite": "^8.4.6",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
