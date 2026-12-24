@@ -9,6 +9,7 @@ import { crearArbol, crearRegalo, crearReno, crearTrineo } from './modelos.js';
 import { crearChispas, crearMundo, suelo } from './mundo.js';
 import { punto, recorrido, T } from './vuelo.js';
 import { crearMusica } from './musica.js';
+import { contar } from './contador.js';
 
 const $ = (s) => document.querySelector(s), V = (x, y, z) => new THREE.Vector3(x, y, z);
 const { smoothstep, lerp, clamp } = THREE.MathUtils;
@@ -177,7 +178,7 @@ function comenzar(desde = 0) {
   cerrar(); t = desde; corriendo = true; control.enabled = false;
   document.body.className = 'historia'; musica.poner('cascabel');
 }
-$('#abrir').onclick = () => { musica.iniciar(); comenzar(quieto ? T.fin : 0); };
+$('#abrir').onclick = () => { contar(limpio('de')); musica.iniciar(); comenzar(quieto ? T.fin : 0); };
 $('#repetir').onclick = () => comenzar();
 $('#saltar').onclick = () => { t = T.fin; };
 

@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite --host",
     "build": "vite build",
-    "captura": "node scripts/captura.mjs"
+    "captura": "node scripts/captura.mjs",
+    "firma": "node --input-type=module -e \"import('./src/contador.js').then(m => console.log(m.huella(process.argv.slice(1).join(' '))))\""
   },
   "dependencies": {
     "three": "^0.188.0"
